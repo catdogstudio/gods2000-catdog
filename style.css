@@ -78,6 +78,15 @@ p { margin: 0 0 10px; }
   gap: 16px;
 }
 
+img.shot {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 8px 0 12px;
+  border-radius: 18px;
+  border: 1px solid #c4ad86;
+}
+
 .hero, .scene {
   position: relative;
   border-radius: 18px;
